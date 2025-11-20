@@ -1,45 +1,42 @@
-📌 Student JDBC Project
+# Student JDBC Project
 
-A simple Java JDBC-based CRUD application to manage student records using a MySQL database.
+A simple Java JDBC-based CRUD application to manage student records using MySQL.
 
-✨ Features
+---
 
-Add new students
+## ✨ Features
+- Add new student  
+- View all students  
+- Search student by ID  
+- Search student by RegNo  
+- Update marks  
+- Update department  
+- Delete student  
+- Check if student exists by RegNo  
+- Find students by department  
 
-View all students
+---
 
-Search student by ID
+## 🛠 Tech Stack
+- Java (JDK 24)
+- JDBC
+- MySQL
+- IntelliJ IDEA
 
-Search student by Registration Number (RegNo)
+---
 
-Update marks
-
-Update department
-
-Delete student
-
-Check if a student exists by RegNo
-
-Find students by department
-
-🛠 Tech Stack
-
-Java (JDK 24)
-
-JDBC
-
-MySQL
-
-IntelliJ IDEA
-
-📂 Project Structure
+## 📂 Project Structure
 src/
- ├── Main.java
- ├── Student.java
- ├── StudentDAO.java
- └── StudentDAOImpl.java
+├── Main.java
+├── Student.java
+├── StudentDAO.java
+└── StudentDAOImpl.java 
 
-🗄️ Database Table
+
+---
+
+## 🗄 Database Table
+```sql
 CREATE TABLE students (
   id INT AUTO_INCREMENT PRIMARY KEY,
   name VARCHAR(100),
@@ -48,11 +45,3 @@ CREATE TABLE students (
   department VARCHAR(50),
   marks INT
 );
-
-🚀 How to Run
-
-Update DB credentials in Main.java
-
-Run Main.java
-
-Choose from the menu to manage student records
